@@ -1,0 +1,21 @@
+{
+  "selected_model": "Linear SVM",
+  "models": {
+    "Naive Bayes": {
+      "artifact": "naive_bayes.joblib",
+      "validation_macro_f1": 0.8534547138914395,
+      "parameters": {
+        "max_features": 50000,
+        "alpha": 0.1
+      }
+    },
+    "Linear SVM": {
+      "artifact": "linear_svm.joblib",
+      "validation_macro_f1": 0.8910885054952519,
+      "parameters": {
+        "max_features": 50000,
+        "C": 1.0
+      }
+    }
+  }
+}
