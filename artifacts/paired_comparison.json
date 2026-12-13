@@ -1,0 +1,17 @@
+{
+  "test_sha256": "da353aef599e49a1d6439e0dfc0c1fdd8c15f42b5d4ae225d1b39cb1cd51de8b",
+  "models_match_published_reports_and_matrices": true,
+  "n": 400,
+  "replicates": 10000,
+  "seed": 441,
+  "method": "Paired percentile bootstrap within recorded product, SVM minus NB",
+  "macro_f1_difference": 0.04543794984804328,
+  "interval_95": [
+    0.014902743896382473,
+    0.07737655196645285
+  ],
+  "both_correct": 339,
+  "only_svm_correct": 29,
+  "only_nb_correct": 11,
+  "both_wrong": 21
+}

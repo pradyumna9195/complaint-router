@@ -1,0 +1,401 @@
+complaint_id,reference,naive_bayes,linear_svm
+17074313,Checking or savings account,Checking or savings account,Checking or savings account
+15711894,Checking or savings account,Checking or savings account,Checking or savings account
+17996921,Checking or savings account,Checking or savings account,Checking or savings account
+15541501,Checking or savings account,Checking or savings account,Checking or savings account
+14743009,Checking or savings account,Checking or savings account,Checking or savings account
+16370781,Checking or savings account,Credit card,Credit card
+17097199,Checking or savings account,Checking or savings account,Checking or savings account
+16469933,Checking or savings account,Checking or savings account,Checking or savings account
+18220207,Checking or savings account,Mortgage,Checking or savings account
+14410968,Checking or savings account,Checking or savings account,Checking or savings account
+18397737,Checking or savings account,Checking or savings account,Checking or savings account
+15306212,Checking or savings account,Debt collection,Debt collection
+14489300,Checking or savings account,Checking or savings account,Checking or savings account
+17159083,Checking or savings account,Checking or savings account,Checking or savings account
+17401472,Checking or savings account,Checking or savings account,Checking or savings account
+15722863,Checking or savings account,Checking or savings account,Checking or savings account
+16633317,Checking or savings account,Checking or savings account,Checking or savings account
+16139610,Checking or savings account,Checking or savings account,Checking or savings account
+16927609,Checking or savings account,Credit card,Checking or savings account
+18170930,Checking or savings account,Checking or savings account,Checking or savings account
+16825156,Checking or savings account,Checking or savings account,Checking or savings account
+16156819,Checking or savings account,Debt collection,Debt collection
+17761449,Checking or savings account,Checking or savings account,Checking or savings account
+15510437,Checking or savings account,Credit card,Checking or savings account
+14521826,Checking or savings account,Checking or savings account,Checking or savings account
+17192877,Checking or savings account,Checking or savings account,Checking or savings account
+18145560,Checking or savings account,Checking or savings account,Checking or savings account
+14632632,Checking or savings account,Checking or savings account,Checking or savings account
+16618636,Checking or savings account,Checking or savings account,Checking or savings account
+16129178,Checking or savings account,Checking or savings account,Checking or savings account
+18030174,Checking or savings account,Checking or savings account,Checking or savings account
+15208946,Checking or savings account,Checking or savings account,Checking or savings account
+15946623,Checking or savings account,Checking or savings account,Checking or savings account
+17840836,Checking or savings account,Checking or savings account,Checking or savings account
+14681997,Checking or savings account,Checking or savings account,Checking or savings account
+15914647,Checking or savings account,Checking or savings account,Checking or savings account
+15320952,Checking or savings account,Checking or savings account,Checking or savings account
+16916501,Checking or savings account,Checking or savings account,Checking or savings account
+17897359,Checking or savings account,Checking or savings account,Checking or savings account
+14741053,Checking or savings account,Checking or savings account,Checking or savings account
+14650875,Checking or savings account,Checking or savings account,Checking or savings account
+14901792,Checking or savings account,Checking or savings account,Checking or savings account
+18080046,Checking or savings account,Checking or savings account,Checking or savings account
+17051056,Checking or savings account,Checking or savings account,Checking or savings account
+16920487,Checking or savings account,Credit card,Checking or savings account
+15747961,Checking or savings account,Checking or savings account,Checking or savings account
+17852541,Checking or savings account,Checking or savings account,Checking or savings account
+16943638,Checking or savings account,Checking or savings account,Checking or savings account
+18343056,Checking or savings account,Checking or savings account,Checking or savings account
+16304185,Checking or savings account,Checking or savings account,Checking or savings account
+14897586,Checking or savings account,Checking or savings account,Checking or savings account
+16236529,Checking or savings account,Checking or savings account,Checking or savings account
+15378564,Checking or savings account,Debt collection,Debt collection
+18344697,Checking or savings account,Checking or savings account,Checking or savings account
+17099572,Checking or savings account,Checking or savings account,Checking or savings account
+16749254,Checking or savings account,Checking or savings account,Checking or savings account
+18040060,Checking or savings account,Checking or savings account,Checking or savings account
+17864994,Checking or savings account,Checking or savings account,Checking or savings account
+17658694,Checking or savings account,Checking or savings account,Checking or savings account
+14842002,Checking or savings account,Checking or savings account,Checking or savings account
+16329123,Checking or savings account,Checking or savings account,Checking or savings account
+14602371,Checking or savings account,Checking or savings account,Checking or savings account
+14411787,Checking or savings account,Checking or savings account,Checking or savings account
+14510955,Checking or savings account,Checking or savings account,Checking or savings account
+14859972,Checking or savings account,Checking or savings account,Checking or savings account
+15096263,Checking or savings account,Checking or savings account,Checking or savings account
+18060318,Checking or savings account,Checking or savings account,Checking or savings account
+17481263,Checking or savings account,Checking or savings account,Checking or savings account
+14730955,Checking or savings account,Checking or savings account,Checking or savings account
+17188281,Checking or savings account,Checking or savings account,Checking or savings account
+17313910,Checking or savings account,Checking or savings account,Checking or savings account
+14717355,Checking or savings account,Checking or savings account,Checking or savings account
+16720864,Checking or savings account,Checking or savings account,Checking or savings account
+16095581,Checking or savings account,Checking or savings account,Credit card
+14564482,Checking or savings account,Checking or savings account,Checking or savings account
+15844866,Checking or savings account,Checking or savings account,Checking or savings account
+17080299,Checking or savings account,Checking or savings account,Checking or savings account
+15379893,Checking or savings account,Checking or savings account,Checking or savings account
+15442669,Checking or savings account,Checking or savings account,Checking or savings account
+15606486,Checking or savings account,Checking or savings account,Checking or savings account
+14870263,Checking or savings account,Checking or savings account,Checking or savings account
+14724157,Checking or savings account,Checking or savings account,Checking or savings account
+17184642,Checking or savings account,Checking or savings account,Checking or savings account
+14390587,Checking or savings account,Checking or savings account,Checking or savings account
+15554039,Checking or savings account,Checking or savings account,Checking or savings account
+17122951,Checking or savings account,Checking or savings account,Checking or savings account
+14698814,Checking or savings account,Checking or savings account,Checking or savings account
+17374769,Checking or savings account,Checking or savings account,Checking or savings account
+15522593,Checking or savings account,Checking or savings account,Checking or savings account
+17585258,Checking or savings account,Checking or savings account,Checking or savings account
+15064383,Checking or savings account,Checking or savings account,Checking or savings account
+16196639,Checking or savings account,Checking or savings account,Checking or savings account
+16449457,Checking or savings account,Checking or savings account,Checking or savings account
+15018136,Checking or savings account,Checking or savings account,Checking or savings account
+18392316,Checking or savings account,Checking or savings account,Checking or savings account
+15690221,Checking or savings account,Checking or savings account,Checking or savings account
+14735665,Checking or savings account,Checking or savings account,Checking or savings account
+15593563,Checking or savings account,Checking or savings account,Checking or savings account
+15190281,Checking or savings account,Checking or savings account,Checking or savings account
+14846492,Checking or savings account,Checking or savings account,Checking or savings account
+14507547,Credit card,Credit card,Credit card
+14722058,Credit card,Checking or savings account,Checking or savings account
+15255040,Credit card,Credit card,Credit card
+17107884,Credit card,Credit card,Credit card
+16289343,Credit card,Credit card,Credit card
+14595862,Credit card,Credit card,Checking or savings account
+17875073,Credit card,Credit card,Credit card
+17202596,Credit card,Credit card,Credit card
+16973606,Credit card,Credit card,Credit card
+15280504,Credit card,Credit card,Credit card
+15017443,Credit card,Debt collection,Debt collection
+17063990,Credit card,Credit card,Credit card
+18054872,Credit card,Checking or savings account,Checking or savings account
+16419037,Credit card,Credit card,Credit card
+15155808,Credit card,Credit card,Credit card
+14724673,Credit card,Checking or savings account,Credit card
+16232527,Credit card,Credit card,Credit card
+16621567,Credit card,Debt collection,Debt collection
+16866365,Credit card,Credit card,Credit card
+16236386,Credit card,Credit card,Credit card
+16336111,Credit card,Credit card,Credit card
+14518286,Credit card,Credit card,Credit card
+17231726,Credit card,Credit card,Credit card
+16168511,Credit card,Credit card,Checking or savings account
+18289889,Credit card,Credit card,Credit card
+16998119,Credit card,Checking or savings account,Credit card
+18075933,Credit card,Credit card,Credit card
+15853209,Credit card,Credit card,Credit card
+14639734,Credit card,Credit card,Credit card
+16141321,Credit card,Debt collection,Debt collection
+15786831,Credit card,Credit card,Credit card
+16312644,Credit card,Debt collection,Credit card
+15193803,Credit card,Checking or savings account,Checking or savings account
+16863417,Credit card,Credit card,Credit card
+16900504,Credit card,Credit card,Credit card
+17856352,Credit card,Credit card,Credit card
+15453784,Credit card,Checking or savings account,Credit card
+16649405,Credit card,Checking or savings account,Checking or savings account
+14484211,Credit card,Credit card,Credit card
+16554183,Credit card,Credit card,Credit card
+17916374,Credit card,Credit card,Credit card
+18368770,Credit card,Credit card,Credit card
+16346080,Credit card,Credit card,Credit card
+16265314,Credit card,Checking or savings account,Checking or savings account
+18053997,Credit card,Credit card,Credit card
+16876755,Credit card,Credit card,Credit card
+17276505,Credit card,Credit card,Credit card
+16235100,Credit card,Mortgage,Mortgage
+17146226,Credit card,Credit card,Credit card
+17229645,Credit card,Credit card,Credit card
+14896003,Credit card,Credit card,Credit card
+16226850,Credit card,Credit card,Credit card
+15810164,Credit card,Credit card,Credit card
+18393787,Credit card,Mortgage,Mortgage
+15277145,Credit card,Debt collection,Debt collection
+16522044,Credit card,Credit card,Credit card
+15822047,Credit card,Credit card,Credit card
+15166974,Credit card,Credit card,Credit card
+16154435,Credit card,Credit card,Credit card
+16760928,Credit card,Credit card,Credit card
+17210602,Credit card,Debt collection,Debt collection
+17111767,Credit card,Credit card,Credit card
+18145562,Credit card,Debt collection,Credit card
+17432401,Credit card,Credit card,Credit card
+17305531,Credit card,Credit card,Credit card
+16538804,Credit card,Credit card,Credit card
+17465437,Credit card,Checking or savings account,Credit card
+17175080,Credit card,Checking or savings account,Credit card
+17452585,Credit card,Credit card,Credit card
+17255618,Credit card,Credit card,Credit card
+16759847,Credit card,Debt collection,Credit card
+14476307,Credit card,Credit card,Credit card
+16172477,Credit card,Credit card,Credit card
+16813520,Credit card,Credit card,Credit card
+16860610,Credit card,Credit card,Credit card
+16984980,Credit card,Credit card,Credit card
+18352478,Credit card,Credit card,Credit card
+17257086,Credit card,Credit card,Credit card
+16685297,Credit card,Credit card,Credit card
+16552375,Credit card,Credit card,Credit card
+18343849,Credit card,Credit card,Credit card
+16244244,Credit card,Credit card,Credit card
+15408942,Credit card,Credit card,Credit card
+18208426,Credit card,Debt collection,Mortgage
+17234731,Credit card,Credit card,Credit card
+17835964,Credit card,Credit card,Credit card
+15489641,Credit card,Credit card,Credit card
+15637373,Credit card,Credit card,Credit card
+15206332,Credit card,Credit card,Credit card
+14902092,Credit card,Checking or savings account,Credit card
+15225745,Credit card,Checking or savings account,Credit card
+15151684,Credit card,Credit card,Credit card
+15661149,Credit card,Credit card,Credit card
+17185860,Credit card,Credit card,Credit card
+16572709,Credit card,Credit card,Credit card
+15147666,Credit card,Credit card,Credit card
+16630442,Credit card,Credit card,Credit card
+14901932,Credit card,Checking or savings account,Checking or savings account
+17217764,Credit card,Credit card,Credit card
+17072636,Credit card,Credit card,Credit card
+16579191,Debt collection,Debt collection,Debt collection
+17884664,Debt collection,Debt collection,Debt collection
+16266614,Debt collection,Debt collection,Debt collection
+14949334,Debt collection,Debt collection,Debt collection
+17305246,Debt collection,Debt collection,Debt collection
+17193860,Debt collection,Debt collection,Debt collection
+16372337,Debt collection,Debt collection,Debt collection
+17277075,Debt collection,Checking or savings account,Debt collection
+17217281,Debt collection,Debt collection,Debt collection
+14732641,Debt collection,Debt collection,Debt collection
+17064820,Debt collection,Debt collection,Debt collection
+15081280,Debt collection,Debt collection,Debt collection
+18332789,Debt collection,Debt collection,Debt collection
+18386424,Debt collection,Debt collection,Debt collection
+15328462,Debt collection,Debt collection,Debt collection
+17403868,Debt collection,Debt collection,Debt collection
+17364357,Debt collection,Debt collection,Debt collection
+18277487,Debt collection,Debt collection,Debt collection
+14526033,Debt collection,Debt collection,Debt collection
+14618519,Debt collection,Mortgage,Debt collection
+15145963,Debt collection,Debt collection,Debt collection
+14438275,Debt collection,Debt collection,Debt collection
+16214558,Debt collection,Debt collection,Debt collection
+17870770,Debt collection,Debt collection,Debt collection
+15683233,Debt collection,Credit card,Debt collection
+16311278,Debt collection,Debt collection,Debt collection
+15150055,Debt collection,Debt collection,Debt collection
+15276954,Debt collection,Debt collection,Debt collection
+16662168,Debt collection,Debt collection,Debt collection
+15146317,Debt collection,Debt collection,Debt collection
+16708845,Debt collection,Debt collection,Debt collection
+19777772,Debt collection,Debt collection,Debt collection
+17884466,Debt collection,Debt collection,Debt collection
+15655993,Debt collection,Debt collection,Debt collection
+15713098,Debt collection,Debt collection,Debt collection
+15773817,Debt collection,Debt collection,Debt collection
+16586614,Debt collection,Debt collection,Debt collection
+15593025,Debt collection,Debt collection,Checking or savings account
+14712895,Debt collection,Debt collection,Debt collection
+16659814,Debt collection,Debt collection,Debt collection
+15365814,Debt collection,Debt collection,Debt collection
+16246395,Debt collection,Debt collection,Debt collection
+17533608,Debt collection,Debt collection,Debt collection
+17877419,Debt collection,Debt collection,Debt collection
+15101160,Debt collection,Debt collection,Debt collection
+16721827,Debt collection,Checking or savings account,Debt collection
+14943680,Debt collection,Debt collection,Debt collection
+17047351,Debt collection,Debt collection,Debt collection
+16178879,Debt collection,Debt collection,Debt collection
+14786161,Debt collection,Debt collection,Debt collection
+14947147,Debt collection,Debt collection,Debt collection
+18063774,Debt collection,Debt collection,Debt collection
+17033449,Debt collection,Debt collection,Debt collection
+15201663,Debt collection,Debt collection,Debt collection
+14870026,Debt collection,Debt collection,Debt collection
+16462037,Debt collection,Debt collection,Debt collection
+16177250,Debt collection,Debt collection,Credit card
+15194850,Debt collection,Credit card,Debt collection
+16035734,Debt collection,Debt collection,Debt collection
+15770818,Debt collection,Debt collection,Debt collection
+15433132,Debt collection,Debt collection,Debt collection
+16933579,Debt collection,Debt collection,Debt collection
+16112368,Debt collection,Debt collection,Debt collection
+15765966,Debt collection,Debt collection,Debt collection
+16073497,Debt collection,Debt collection,Debt collection
+15533949,Debt collection,Debt collection,Debt collection
+15776496,Debt collection,Debt collection,Debt collection
+16684286,Debt collection,Debt collection,Debt collection
+16780411,Debt collection,Debt collection,Debt collection
+14799240,Debt collection,Debt collection,Debt collection
+15642361,Debt collection,Debt collection,Debt collection
+17072945,Debt collection,Debt collection,Debt collection
+14637126,Debt collection,Checking or savings account,Debt collection
+18347470,Debt collection,Debt collection,Debt collection
+15438380,Debt collection,Debt collection,Debt collection
+14848446,Debt collection,Debt collection,Debt collection
+16737620,Debt collection,Debt collection,Debt collection
+17121554,Debt collection,Debt collection,Debt collection
+18351544,Debt collection,Debt collection,Debt collection
+16974610,Debt collection,Debt collection,Debt collection
+17333123,Debt collection,Debt collection,Debt collection
+16282655,Debt collection,Debt collection,Debt collection
+17293759,Debt collection,Debt collection,Debt collection
+16140583,Debt collection,Debt collection,Debt collection
+16248390,Debt collection,Debt collection,Mortgage
+17281107,Debt collection,Debt collection,Debt collection
+15847048,Debt collection,Debt collection,Debt collection
+17957300,Debt collection,Debt collection,Debt collection
+14931261,Debt collection,Debt collection,Debt collection
+15906017,Debt collection,Debt collection,Debt collection
+15115889,Debt collection,Debt collection,Credit card
+16085002,Debt collection,Checking or savings account,Debt collection
+15479763,Debt collection,Mortgage,Debt collection
+14736923,Debt collection,Debt collection,Debt collection
+17059986,Debt collection,Mortgage,Debt collection
+16914132,Debt collection,Debt collection,Debt collection
+16973184,Debt collection,Debt collection,Debt collection
+14679083,Debt collection,Debt collection,Debt collection
+16131949,Debt collection,Debt collection,Debt collection
+15053173,Debt collection,Mortgage,Debt collection
+16686710,Mortgage,Mortgage,Mortgage
+15114098,Mortgage,Debt collection,Mortgage
+15378676,Mortgage,Credit card,Checking or savings account
+16037322,Mortgage,Mortgage,Mortgage
+17838453,Mortgage,Mortgage,Mortgage
+15259357,Mortgage,Mortgage,Mortgage
+16106033,Mortgage,Mortgage,Mortgage
+16552900,Mortgage,Mortgage,Mortgage
+16323262,Mortgage,Mortgage,Mortgage
+16852133,Mortgage,Mortgage,Mortgage
+14881765,Mortgage,Mortgage,Mortgage
+18277503,Mortgage,Mortgage,Mortgage
+18096781,Mortgage,Mortgage,Mortgage
+16710540,Mortgage,Mortgage,Mortgage
+15196008,Mortgage,Mortgage,Mortgage
+16289399,Mortgage,Mortgage,Mortgage
+15876815,Mortgage,Debt collection,Mortgage
+16226521,Mortgage,Checking or savings account,Checking or savings account
+18004543,Mortgage,Mortgage,Credit card
+18349892,Mortgage,Mortgage,Credit card
+15865920,Mortgage,Mortgage,Mortgage
+17761542,Mortgage,Debt collection,Mortgage
+18253012,Mortgage,Mortgage,Mortgage
+16220336,Mortgage,Mortgage,Mortgage
+16153680,Mortgage,Mortgage,Mortgage
+15097552,Mortgage,Mortgage,Mortgage
+14501710,Mortgage,Mortgage,Mortgage
+16274197,Mortgage,Mortgage,Mortgage
+15964505,Mortgage,Mortgage,Mortgage
+15558867,Mortgage,Mortgage,Mortgage
+15492875,Mortgage,Mortgage,Checking or savings account
+16013044,Mortgage,Mortgage,Mortgage
+15540427,Mortgage,Mortgage,Mortgage
+15306372,Mortgage,Mortgage,Mortgage
+16855182,Mortgage,Mortgage,Mortgage
+17167323,Mortgage,Mortgage,Mortgage
+15257593,Mortgage,Mortgage,Mortgage
+17866623,Mortgage,Mortgage,Mortgage
+14984542,Mortgage,Mortgage,Mortgage
+15294377,Mortgage,Mortgage,Mortgage
+14972487,Mortgage,Mortgage,Mortgage
+16516980,Mortgage,Mortgage,Mortgage
+16531148,Mortgage,Mortgage,Mortgage
+18051709,Mortgage,Mortgage,Mortgage
+16956530,Mortgage,Mortgage,Mortgage
+17067490,Mortgage,Mortgage,Mortgage
+18086709,Mortgage,Mortgage,Mortgage
+18281826,Mortgage,Credit card,Mortgage
+15091553,Mortgage,Mortgage,Mortgage
+15602570,Mortgage,Mortgage,Mortgage
+15526642,Mortgage,Mortgage,Mortgage
+17808509,Mortgage,Mortgage,Mortgage
+14592455,Mortgage,Mortgage,Mortgage
+18059199,Mortgage,Mortgage,Mortgage
+14869736,Mortgage,Mortgage,Mortgage
+15549976,Mortgage,Debt collection,Debt collection
+17223758,Mortgage,Mortgage,Mortgage
+14924391,Mortgage,Mortgage,Mortgage
+15016761,Mortgage,Mortgage,Mortgage
+17480170,Mortgage,Mortgage,Mortgage
+15227200,Mortgage,Mortgage,Mortgage
+16321591,Mortgage,Mortgage,Mortgage
+16630211,Mortgage,Mortgage,Mortgage
+17835777,Mortgage,Mortgage,Mortgage
+17142396,Mortgage,Mortgage,Mortgage
+17802471,Mortgage,Mortgage,Mortgage
+16804363,Mortgage,Mortgage,Mortgage
+18148455,Mortgage,Mortgage,Mortgage
+16810674,Mortgage,Mortgage,Mortgage
+15690486,Mortgage,Mortgage,Mortgage
+16637079,Mortgage,Mortgage,Mortgage
+14596154,Mortgage,Mortgage,Mortgage
+18045378,Mortgage,Mortgage,Mortgage
+17228053,Mortgage,Mortgage,Mortgage
+16393683,Mortgage,Mortgage,Mortgage
+16032164,Mortgage,Mortgage,Mortgage
+16758771,Mortgage,Mortgage,Mortgage
+14535333,Mortgage,Mortgage,Mortgage
+14421300,Mortgage,Mortgage,Mortgage
+18225841,Mortgage,Mortgage,Mortgage
+15884054,Mortgage,Mortgage,Mortgage
+15846611,Mortgage,Mortgage,Mortgage
+15503804,Mortgage,Mortgage,Mortgage
+16756604,Mortgage,Mortgage,Mortgage
+18088377,Mortgage,Mortgage,Mortgage
+15353406,Mortgage,Mortgage,Debt collection
+17401688,Mortgage,Mortgage,Mortgage
+17139396,Mortgage,Mortgage,Mortgage
+16254550,Mortgage,Mortgage,Mortgage
+14469975,Mortgage,Mortgage,Mortgage
+15093215,Mortgage,Mortgage,Mortgage
+15172629,Mortgage,Mortgage,Mortgage
+14752769,Mortgage,Mortgage,Mortgage
+15915384,Mortgage,Mortgage,Mortgage
+18050363,Mortgage,Mortgage,Mortgage
+15147424,Mortgage,Mortgage,Mortgage
+17209043,Mortgage,Mortgage,Mortgage
+16896393,Mortgage,Mortgage,Mortgage
+17854855,Mortgage,Checking or savings account,Mortgage
+16589308,Mortgage,Mortgage,Mortgage
