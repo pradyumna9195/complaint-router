@@ -4,20 +4,26 @@ A CS 441 prototype that suggests a category for an English-language consumer com
 
 ## Run locally
 
-From this folder, use Python 3.12 and curl:
+From this folder, use Python 3.12. The repository includes the exact 400-record test split and both trained models from the reported run, so you can evaluate them or run the demo immediately after installing dependencies.
 
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python download.py
-python prepare.py
-python train.py fit
 python train.py evaluate
 python -m streamlit run app.py
 ```
 
-Once trained, rerun only the last command to open the demo. Choose a fictional example or paste a redacted complaint. Use **Model results** to compare the two classifiers and see the confusion matrix.
+Choose a fictional example or paste a redacted complaint. Open **Model results** to compare the two classifiers and see the confusion matrix.
+
+To rebuild the splits and retrain from the official archives, install curl and run these commands in a separate checkout to preserve the reported run:
+
+```sh
+python download.py
+python prepare.py
+python train.py fit
+python train.py evaluate
+```
 
 ## Data and evaluation
 
@@ -30,4 +36,4 @@ The [CFPB narratives archive](https://www.consumerfinance.gov/foia-requests/foia
 - Both models use the same word and two-word TF-IDF features. The pipeline tunes each model on validation macro-F1, saves the winner, then separately scores both models on the frozen test set.
 - The pitch targets macro-F1 of at least 0.85 and recall of at least 0.80 for each class. The balanced test estimates performance across the four supported categories. Actual complaint frequencies and cases involving multiple or unsupported products can change results.
 
-Local data files include complaint text. Keep them out of a public repository. The app examples are fictional. The review of a 40-record sample proposed in the pitch is a separate check on how well the recorded labels match the narratives.
+The versioned test split uses narratives published in the CFPB's public archive. Raw archives and the training and validation splits stay local. The app examples are fictional. The proposed manual review of 10 test complaints per category is pending.

@@ -1,4 +1,7 @@
 .venv/
 __pycache__/
-data/
+data/*
+!data/test.jsonl
 artifacts/*.joblib
+!artifacts/linear_svm.joblib
+!artifacts/naive_bayes.joblib
