@@ -8,8 +8,6 @@ import random
 import re
 from zipfile import ZipFile
 
-from langdetect import DetectorFactory, LangDetectException, detect
-
 from download import RAW, ROOT
 
 PRODUCTS = ("Checking or savings account", "Credit card", "Debt collection", "Mortgage")
@@ -63,6 +61,8 @@ def fingerprint(words):
 
 
 def prepare():
+    from langdetect import DetectorFactory, LangDetectException, detect
+
     DetectorFactory.seed = SEED
     pools = defaultdict(list)
     for split, row in records():

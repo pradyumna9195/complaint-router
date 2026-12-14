@@ -21,6 +21,7 @@ Choose a fictional example or paste a redacted complaint. Open **Model results**
 To rebuild the splits and retrain from the official archives, install curl and run these commands in a separate checkout to preserve the reported run:
 
 ```sh
+python -m pip install -r requirements-training.txt
 python download.py
 python prepare.py
 python train.py fit
