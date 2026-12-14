@@ -1,0 +1,41 @@
+{
+  "total_reviewed": 40,
+  "matching_labels": 34,
+  "different_labels": 0,
+  "unclear": 6,
+  "ambiguous": 10,
+  "overall_agreement": 0.85,
+  "agreement_excluding_unclear": 1.0,
+  "per_category": {
+    "Checking or savings account": {
+      "total": 10,
+      "match": 10,
+      "unclear": 0
+    },
+    "Credit card": {
+      "total": 10,
+      "match": 8,
+      "unclear": 2
+    },
+    "Debt collection": {
+      "total": 10,
+      "match": 7,
+      "unclear": 3
+    },
+    "Mortgage": {
+      "total": 10,
+      "match": 9,
+      "unclear": 1
+    }
+  },
+  "disagreements": [],
+  "test_sha256": "da353aef599e49a1d6439e0dfc0c1fdd8c15f42b5d4ae225d1b39cb1cd51de8b",
+  "annotations_sha256": "fcf5e590a0baf62016418b7a988b05b02218e53616b6e888b0231b76dd734d79",
+  "classifiable": 34,
+  "sampling": {
+    "seed": 441,
+    "per_category": 10,
+    "method": "random.Random: sample within PRODUCTS order, then shuffle",
+    "row_id_convention": "zero-based line index in data/test.jsonl"
+  }
+}

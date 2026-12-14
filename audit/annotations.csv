@@ -1,0 +1,41 @@
+row_id,complaint_id,reviewer_label,ambiguous,notes
+217,18277487,Debt collection,No,
+60,16329123,Checking or savings account,No,
+367,18148455,Mortgage,No,
+78,15442669,Checking or savings account,No,
+22,17761449,Checking or savings account,No,
+292,15479763,Debt collection,No,
+239,16659814,Unclear,Yes,Asks to delete an unauthorized account but never says what type it is.
+97,15593563,Checking or savings account,No,
+388,16254550,Mortgage,Yes,Chose Mortgage for the loan on a family home; narrative also involves an estate dispute and a home sale.
+255,16462037,Debt collection,No,
+395,15147424,Mortgage,No,
+152,15810164,Unclear,Yes,Disputes late payment remarks on unspecified accounts; no product is identified.
+57,17864994,Checking or savings account,No,
+266,15776496,Unclear,Yes,Identity theft block request; account names are redacted and no product type is given.
+177,17257086,Credit card,No,
+305,15259357,Mortgage,No,
+165,16538804,Credit card,No,
+301,15114098,Mortgage,No,
+218,14526033,Debt collection,No,
+175,16984980,Credit card,No,
+112,18054872,Credit card,Yes,Impersonation scam spanning credit card cash advances and checking transfers. Chose Credit card because the disputed balance and requested reversal are on the card.
+397,16896393,Mortgage,No,
+100,14507547,Credit card,Yes,Deferred-interest medical financing through a card issuer; never explicitly called a credit card.
+51,16236529,Checking or savings account,No,
+209,14732641,Debt collection,No,
+374,16393683,Mortgage,No,
+355,15549976,Unclear,Yes,Largely incoherent legal language about an unnamed debt and real property; could be mortgage or debt collection.
+275,14848446,Debt collection,No,
+195,15147666,Credit card,No,
+147,16235100,Unclear,Yes,Hardship application and days past due with PennFed; the loan or card type is not stated.
+246,14943680,Debt collection,No,
+19,18170930,Checking or savings account,No,
+230,16708845,Unclear,Yes,Requests removal of an unauthorized account without identifying its type.
+335,17167323,Mortgage,No,
+319,18349892,Mortgage,Yes,"Very short. Chose Mortgage because 'reinstatement' suggests a home loan, but the product is not stated."
+98,15190281,Checking or savings account,No,
+88,15522593,Checking or savings account,No,
+138,14484211,Credit card,No,
+135,17856352,Credit card,No,
+27,14632632,Checking or savings account,No,

@@ -1,5 +1,18 @@
 .venv/
 __pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+verification/
+.env
+.env.*
+!.env.example
+.aws/
+.streamlit/secrets.toml
+# Preserve original local audit sheets; version the narrative-free annotations instead.
+/manual_audit.csv
+/manual_audit_completed.csv
+/manual_audit_results.json
 data/*
 !data/test.jsonl
 artifacts/*.joblib

@@ -38,6 +38,9 @@ with route:
     text = st.text_area("Complaint text", value=EXAMPLES.get(sample, ""), height=160,
                         max_chars=12000, key=f"complaint-{sample}")
     st.caption("Use a fictional or redacted complaint. This prototype covers four product categories.")
+    st.caption("English complaints only. The model always chooses one supported category; "
+               "it cannot identify unsupported products or resolve complaints involving multiple products. "
+               "Human review is required.")
     if st.button("Suggest category", type="primary"):
         if not text.strip():
             st.warning("Enter a complaint first.")
